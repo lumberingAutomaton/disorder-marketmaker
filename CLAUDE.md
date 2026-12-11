@@ -7,6 +7,7 @@ apply here too. `../disorder-iou` tracks what auctions have cost; this one helps
 
 ## Read first
 
+- `README.md`: what it does, for players. Keep it current when the chart changes.
 - `docs/NOTES.md`: the idea, what the game and Auctionator do.
 - `docs/TODO.md`: what's next and still open.
 
