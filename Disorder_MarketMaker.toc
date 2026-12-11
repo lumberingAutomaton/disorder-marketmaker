@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Disorder - Market Maker
+## Category: Disorder
+## Notes: Shows the shape of the auction house market for the item you're looking at.
+## Version: 0.12.0
+## SavedVariables: Disorder_MarketMakerDB
+## OptionalDeps: Auctionator
+
+Bars.lua
+Snapshots.lua
+List.lua
+Scan.lua
+Chart.lua
